@@ -1,0 +1,6 @@
+{
+  "name": "Al-Quran & Islamic Guide",
+  "description": "A beautiful premium Islamic application featuring complete Quran, audio recitation, bookmarks, and Islamic knowledge articles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
